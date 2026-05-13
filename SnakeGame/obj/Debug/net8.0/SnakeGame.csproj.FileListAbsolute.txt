@@ -1,0 +1,14 @@
+/home/a/yayın/SnakeGame/bin/Debug/net8.0/SnakeGame
+/home/a/yayın/SnakeGame/bin/Debug/net8.0/SnakeGame.deps.json
+/home/a/yayın/SnakeGame/bin/Debug/net8.0/SnakeGame.runtimeconfig.json
+/home/a/yayın/SnakeGame/bin/Debug/net8.0/SnakeGame.dll
+/home/a/yayın/SnakeGame/bin/Debug/net8.0/SnakeGame.pdb
+/home/a/yayın/SnakeGame/obj/Debug/net8.0/SnakeGame.GeneratedMSBuildEditorConfig.editorconfig
+/home/a/yayın/SnakeGame/obj/Debug/net8.0/SnakeGame.AssemblyInfoInputs.cache
+/home/a/yayın/SnakeGame/obj/Debug/net8.0/SnakeGame.AssemblyInfo.cs
+/home/a/yayın/SnakeGame/obj/Debug/net8.0/SnakeGame.csproj.CoreCompileInputs.cache
+/home/a/yayın/SnakeGame/obj/Debug/net8.0/SnakeGame.dll
+/home/a/yayın/SnakeGame/obj/Debug/net8.0/refint/SnakeGame.dll
+/home/a/yayın/SnakeGame/obj/Debug/net8.0/SnakeGame.pdb
+/home/a/yayın/SnakeGame/obj/Debug/net8.0/SnakeGame.genruntimeconfig.cache
+/home/a/yayın/SnakeGame/obj/Debug/net8.0/ref/SnakeGame.dll

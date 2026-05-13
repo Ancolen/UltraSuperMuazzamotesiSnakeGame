@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Optimize>true</Optimize>
+    <AssemblyName>SnakeGame</AssemblyName>
+    <RootNamespace>SnakeGame</RootNamespace>
+  </PropertyGroup>
+
+  <!-- Linux: libSDL2.so symlink — dotnet DllImport için gerekli -->
+  <Target Name="LinkSdl2" AfterTargets="Build" Condition="$([MSBuild]::IsOSPlatform('Linux'))">
+    <Exec Command="ln -sf /usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0 $(OutputPath)libSDL2.so"
+          IgnoreExitCode="true" />
+  </Target>
+
+</Project>
